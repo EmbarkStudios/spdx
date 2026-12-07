@@ -168,9 +168,8 @@ impl Licensee {
         };
 
         // Fail if there is any trailing non-whitespace, Licensee only ever has a single license term and optional exception
-        if let offset = lexer.offset()
-            && offset < original.len()
-        {
+        let offset = lexer.offset();
+        if offset < original.len() {
             let trailing = &original[offset..];
             if let Some(non_whitespace) = trailing
                 .char_indices()
@@ -217,7 +216,6 @@ impl Licensee {
                         // At the moment this is the only license with multiple versions that uses this stupid scheme, so
                         // we just special case it, but if more turn up in the future then it should be generalized
                         if a.name.starts_with("LPPL-") && b.name.starts_with("LPPL-") {
-                            core::hint::cold_path();
                             return a.name > b.name;
                         }
 

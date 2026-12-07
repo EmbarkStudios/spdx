@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- next-header -->
 ## [Unreleased] - ReleaseDate
+## [0.13.8] - 2026-12-07
 ### Changed
 - [PR#106](https://github.com/EmbarkStudios/spdx/pull/106) reverted back to ancient 1.85.0, closing [#105](https://github.com/EmbarkStudios/spdx/issues/105).
 
@@ -253,7 +254,8 @@ a user provided callback
 [PR#78]: https://github.com/EmbarkStudios/spdx/pull/78
 
 <!-- next-url -->
-[Unreleased]: https://github.com/EmbarkStudios/spdx/compare/0.13.7...HEAD
+[Unreleased]: https://github.com/EmbarkStudios/spdx/compare/0.13.8...HEAD
+[0.13.8]: https://github.com/EmbarkStudios/spdx/compare/0.13.7...0.13.8
 [0.13.7]: https://github.com/EmbarkStudios/spdx/compare/0.13.6...0.13.7
 [0.13.6]: https://github.com/EmbarkStudios/spdx/compare/0.13.5...0.13.6
 [0.13.5]: https://github.com/EmbarkStudios/spdx/compare/0.13.4...0.13.5

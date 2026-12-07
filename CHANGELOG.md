@@ -8,6 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- next-header -->
 ## [Unreleased] - ReleaseDate
+### Changed
+- [PR#106](https://github.com/EmbarkStudios/spdx/pull/106) reverted back to ancient 1.85.0, closing [#105](https://github.com/EmbarkStudios/spdx/issues/105).
+
 ## [0.13.7] - 2026-11-27
 ### Fixed
 - [PR#103](https://github.com/EmbarkStudios/spdx/pull/103) resolved [#99](https://github.com/EmbarkStudios/spdx/issues/99) by making `spdx::detection::cache` pub.
